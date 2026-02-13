@@ -12,13 +12,13 @@
 /* PAGE BACKGROUND */
 body{
     min-height:100vh;
-    background: linear-gradient(135deg, #1b1f6a, #3a2fa4, #5a4bdc);
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
     color:#fff;
 }
 
 /* HEADER */
 header{
-    background: rgba(0,0,0,0.25);
+    background: rgba(0,0,0,0.3);
     backdrop-filter: blur(10px);
     padding:20px 10px;
     text-align:center;
@@ -40,43 +40,47 @@ header p{
     margin:auto;
 }
 
-/* UPDATE BOX */
-.update-box{
+/* UPDATE */
+.update{
     background: rgba(255,255,255,0.95);
     color:#000;
-    padding:20px;
+    padding:15px;
     border-radius:10px;
-    margin-bottom:20px;
-    box-shadow:0 10px 30px rgba(0,0,0,0.25);
-}
-
-.update-box h2{
-    color:#d93025;
-    margin-bottom:10px;
-}
-
-/* UPDATE LIST */
-.update{
-    border-bottom:1px solid #ddd;
-    padding:10px 0;
+    margin-bottom:15px;
     font-size:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
 }
 
-.update:last-child{
-    border-bottom:none;
+/* TAGS */
+.tag-breaking{
+    background:red;
+    color:#fff;
+    padding:3px 8px;
+    border-radius:5px;
+    font-size:12px;
+    margin-right:5px;
+}
+
+.tag-new{
+    background:green;
+    color:#fff;
+    padding:3px 8px;
+    border-radius:5px;
+    font-size:12px;
+    margin-right:5px;
 }
 
 /* BUTTONS */
 .buttons{
     display:flex;
+    flex-wrap:wrap;
     gap:15px;
-    margin-bottom:30px;
+    margin-top:20px;
 }
 
 .buttons a{
-    flex:1;
+    flex:1 1 150px;
     text-decoration:none;
-    background:#7c5cff;
     color:#fff;
     padding:14px;
     text-align:center;
@@ -85,9 +89,16 @@ header p{
     transition:0.3s;
 }
 
+/* Different Colors */
+.buttons a:nth-child(1){ background:#ff0000; }
+.buttons a:nth-child(2){ background:#007BFF; }
+.buttons a:nth-child(3){ background:#28a745; }
+.buttons a:nth-child(4){ background:#6f42c1; }
+.buttons a:nth-child(5){ background:#ff9800; }
+
 .buttons a:hover{
-    background:#6a4cff;
-    transform:translateY(-2px);
+    transform:translateY(-3px);
+    opacity:0.9;
 }
 
 /* FOOTER */
@@ -97,6 +108,7 @@ footer{
     text-align:center;
     padding:12px;
     font-size:14px;
+    margin-top:30px;
 }
 </style>
 </head>
@@ -109,6 +121,7 @@ footer{
 </header>
 
 <div class="container">
+
 <div class="update">
     <span class="tag-breaking">BREAKING</span>
     BSEB 10th Exam Date 2025 notice released.
@@ -122,14 +135,16 @@ footer{
 <div class="update">
     BSEB official website par naya notice expected.
 </div>
+
 <div class="buttons">
      <a href="bseb-10th.html">BSEB 10th</a>
      <a href="bseb-12th.html">BSEB 12th</a>
      <a href="bseb-pyq.html">Model Papers 2026</a>
      <a href="nsp">NSP</a>
      <a href="bscc">BSCC</a>
+</div>
 
-    </div>
+</div>
 
 <footer>
     © 2025 Bihar Education Updates | For Students
